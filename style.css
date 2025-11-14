@@ -1,0 +1,150 @@
+/* Import a fun font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #1a1a2e; /* Dark navy background */
+    color: #e0e0e0; /* Light text color */
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #16213e; /* Slightly lighter navy */
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    max-width: 500px;
+    width: 100%;
+    padding: 30px;
+    border: 1px solid #0f3460;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 600;
+    margin: 0;
+    color: #e94560; /* Vibrant pink/red accent */
+}
+
+header p {
+    font-size: 16px;
+    margin: 5px 0 0;
+    color: #c0c0c0;
+}
+
+#timer-container {
+    margin-bottom: 20px;
+}
+
+#time-circle {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 3px solid #e94560;
+    color: #ffffff;
+    font-size: 28px;
+    line-height: 70px;
+    margin: 0 auto;
+    font-weight: 600;
+}
+
+#time {
+    /* The time span itself doesn't need extra positioning in this layout */
+}
+
+#quiz-container {
+    padding: 20px;
+    background-color: rgba(0,0,0,0.2);
+    border-radius: 10px;
+}
+
+#question-container {
+    font-size: 48px;
+    font-weight: 600;
+    margin: 20px 0;
+    color: #ffffff;
+}
+
+#input {
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    text-align: center;
+    color: #ffffff;
+    padding: 10px;
+    width: 80%;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #0f3460;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#input::placeholder {
+    color: #888;
+}
+
+#input:focus {
+    border-bottom-color: #e94560;
+}
+
+button {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+#submit-button {
+    background-color: #1f4068; /* Blue button */
+}
+
+#submit-button:hover {
+    background-color: #265080;
+    transform: translateY(-2px);
+}
+
+#start-button {
+    background-color: #0f3460; /* Darker blue start button */
+    display: block; /* Make it take full width for better spacing */
+    width: 100%;
+}
+
+#start-button:hover {
+    background-color: #1a5ca1;
+    transform: translateY(-2px);
+}
+
+
+#result {
+    font-size: 20px;
+    margin-top: 15px;
+    font-weight: 600;
+    min-height: 30px; /* Reserve space to prevent layout shift */
+}
+
+#score-container {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+#score {
+    color: #e94560; /* Highlight score with accent color */
+    font-size: 24px;
+}
